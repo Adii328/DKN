@@ -1,0 +1,21 @@
+# Backend
+dkn-backend/target/
+dkn-backend/.classpath
+dkn-backend/.project
+dkn-backend/.settings/
+dkn-backend/.idea/
+
+# Frontend
+dkn-frontend/node_modules/
+dkn-frontend/dist/
+dkn-frontend/.vite/
+dkn-frontend/.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
